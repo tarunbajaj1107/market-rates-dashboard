@@ -76,7 +76,7 @@
                     <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
                 </span>
                 <span class="text-slate-300 font-medium">Live Synced</span>
-                <span class="text-slate-500 text-[10px]">2026-12-22 19:42:33 UTC</span>
+                <span class="text-slate-500 text-[10px]">2026-12-22 23:59:58 UTC</span>
             </div>
 
             <a href="https://github.com/tarunbajaj1107/market-rates-dashboard/actions/workflows/update_dashboard.yml" 
@@ -101,8 +101,8 @@
                 <span class="text-xs font-semibold text-cyan-400">SOFR: 4.17%</span>
             </div>
             <div class="text-[11px] text-slate-400 flex justify-between pt-2 border-t border-slate-800/60 mt-1">
-                <span>US 2Y: <strong class="text-slate-200">4.86%</strong></span>
-                <span>US 2Y/10Y Spread: <strong class="text-cyan-400">15 bps</strong></span>
+                <span>US 2Y: <strong class="text-slate-200">4.85%</strong></span>
+                <span>US 2Y/10Y Spread: <strong class="text-cyan-400">16 bps</strong></span>
             </div>
         </div>
 
@@ -144,8 +144,8 @@
                 <i class="fa-solid fa-globe text-xs text-emerald-400"></i>
             </div>
             <div class="my-1">
-                <span class="text-sm font-bold text-slate-100 block">Brent: $91.43 / bbl</span>
-                <span class="text-xs text-slate-300">Gold: ₹125,638</span>
+                <span class="text-sm font-bold text-slate-100 block">Brent: $91.35 / bbl</span>
+                <span class="text-xs text-slate-300">Gold: ₹125,861</span>
             </div>
             <div class="text-[11px] text-slate-400 flex justify-between pt-2 border-t border-slate-800/60 mt-1">
                 <span>Macro Environment:</span>
@@ -202,7 +202,7 @@
                     <div class="space-y-3 text-xs text-slate-300">
                         <div class="flex items-start space-x-2">
                             <i class="fa-solid fa-circle-chevron-right text-cyan-400 mt-0.5 flex-shrink-0"></i>
-                            <p><strong>US Treasury Curve:</strong> 10Y Benchmark at <strong>5.02%</strong> with 2Y-10Y spread at <strong>15 bps</strong>.</p>
+                            <p><strong>US Treasury Curve:</strong> 10Y Benchmark at <strong>5.02%</strong> with 2Y-10Y spread at <strong>16 bps</strong>.</p>
                         </div>
                         <div class="flex items-start space-x-2">
                             <i class="fa-solid fa-circle-chevron-right text-amber-400 mt-0.5 flex-shrink-0"></i>
@@ -253,7 +253,7 @@
                 <tbody class="divide-y divide-slate-800/60 text-slate-200">
                     <tr><td class="py-2.5 px-3 font-bold">3M T-Bill</td><td class="py-2.5 px-3 text-cyan-400">4.45%</td><td class="py-2.5 px-3 text-amber-400">6.13%</td><td class="py-2.5 px-3 text-indigo-300">167 bps</td></tr>
                     <tr><td class="py-2.5 px-3 font-bold">6M T-Bill</td><td class="py-2.5 px-3 text-cyan-400">4.65%</td><td class="py-2.5 px-3 text-amber-400">6.64%</td><td class="py-2.5 px-3 text-indigo-300">198 bps</td></tr>
-                    <tr><td class="py-2.5 px-3 font-bold">2Y Sovereign</td><td class="py-2.5 px-3 text-cyan-400">4.86%</td><td class="py-2.5 px-3 text-amber-400">6.83%</td><td class="py-2.5 px-3 text-indigo-300">196 bps</td></tr>
+                    <tr><td class="py-2.5 px-3 font-bold">2Y Sovereign</td><td class="py-2.5 px-3 text-cyan-400">4.85%</td><td class="py-2.5 px-3 text-amber-400">6.83%</td><td class="py-2.5 px-3 text-indigo-300">198 bps</td></tr>
                     <tr><td class="py-2.5 px-3 font-bold">5Y Sovereign</td><td class="py-2.5 px-3 text-cyan-400">4.86%</td><td class="py-2.5 px-3 text-amber-400">7.15%</td><td class="py-2.5 px-3 text-indigo-300">229 bps</td></tr>
                     <tr><td class="py-2.5 px-3 font-bold">10Y Sovereign</td><td class="py-2.5 px-3 text-cyan-400">5.02%</td><td class="py-2.5 px-3 text-amber-400">7.27%</td><td class="py-2.5 px-3 text-indigo-300">225 bps</td></tr>
                 </tbody>
@@ -271,7 +271,7 @@
 
     <script>
         const tenors = ['3M', '6M', '2Y', '5Y', '10Y'];
-        const usData = [4.45, 4.65, 4.86, 4.86, 5.02];
+        const usData = [4.45, 4.65, 4.85, 4.86, 5.02];
         const inData = [6.13, 6.64, 6.83, 7.15, 7.27];
         const spreadData = usData.map((u, i) => Math.round((inData[i] - u) * 100));
 
