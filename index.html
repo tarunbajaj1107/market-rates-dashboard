@@ -76,7 +76,7 @@
                     <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
                 </span>
                 <span class="text-slate-300 font-medium">Live Synced</span>
-                <span class="text-slate-500 text-[10px]">2026-12-28 19:35:24 UTC</span>
+                <span class="text-slate-500 text-[10px]">2026-12-29 02:40:10 UTC</span>
             </div>
 
             <a href="https://github.com/tarunbajaj1107/market-rates-dashboard/actions/workflows/update_dashboard.yml" 
@@ -114,7 +114,7 @@
             </div>
             <div class="flex items-baseline justify-between my-1">
                 <span class="text-2xl font-extrabold font-mono tracking-tight text-white">7.27%</span>
-                <span class="text-xs font-semibold text-amber-400">USD/INR: ₹93.00</span>
+                <span class="text-xs font-semibold text-amber-400">USD/INR: ₹93.53</span>
             </div>
             <div class="text-[11px] text-slate-400 flex justify-between pt-2 border-t border-slate-800/60 mt-1">
                 <span>India 2Y: <strong class="text-slate-200">6.87%</strong></span>
@@ -144,8 +144,8 @@
                 <i class="fa-solid fa-globe text-xs text-emerald-400"></i>
             </div>
             <div class="my-1">
-                <span class="text-sm font-bold text-slate-100 block">Brent: $87.95 / bbl</span>
-                <span class="text-xs text-slate-300">Gold: ₹126,086</span>
+                <span class="text-sm font-bold text-slate-100 block">Brent: $88.78 / bbl</span>
+                <span class="text-xs text-slate-300">Gold: ₹127,258</span>
             </div>
             <div class="text-[11px] text-slate-400 flex justify-between pt-2 border-t border-slate-800/60 mt-1">
                 <span>Macro Environment:</span>
@@ -251,10 +251,10 @@
                     </tr>
                 </thead>
                 <tbody class="divide-y divide-slate-800/60 text-slate-200">
-                    <tr><td class="py-2.5 px-3 font-bold">3M T-Bill</td><td class="py-2.5 px-3 text-cyan-400">4.46%</td><td class="py-2.5 px-3 text-amber-400">6.11%</td><td class="py-2.5 px-3 text-indigo-300">165 bps</td></tr>
-                    <tr><td class="py-2.5 px-3 font-bold">6M T-Bill</td><td class="py-2.5 px-3 text-cyan-400">4.66%</td><td class="py-2.5 px-3 text-amber-400">6.64%</td><td class="py-2.5 px-3 text-indigo-300">197 bps</td></tr>
+                    <tr><td class="py-2.5 px-3 font-bold">3M T-Bill</td><td class="py-2.5 px-3 text-cyan-400">4.50%</td><td class="py-2.5 px-3 text-amber-400">6.11%</td><td class="py-2.5 px-3 text-indigo-300">161 bps</td></tr>
+                    <tr><td class="py-2.5 px-3 font-bold">6M T-Bill</td><td class="py-2.5 px-3 text-cyan-400">4.64%</td><td class="py-2.5 px-3 text-amber-400">6.64%</td><td class="py-2.5 px-3 text-indigo-300">200 bps</td></tr>
                     <tr><td class="py-2.5 px-3 font-bold">2Y Sovereign</td><td class="py-2.5 px-3 text-cyan-400">4.85%</td><td class="py-2.5 px-3 text-amber-400">6.87%</td><td class="py-2.5 px-3 text-indigo-300">202 bps</td></tr>
-                    <tr><td class="py-2.5 px-3 font-bold">5Y Sovereign</td><td class="py-2.5 px-3 text-cyan-400">4.86%</td><td class="py-2.5 px-3 text-amber-400">7.14%</td><td class="py-2.5 px-3 text-indigo-300">227 bps</td></tr>
+                    <tr><td class="py-2.5 px-3 font-bold">5Y Sovereign</td><td class="py-2.5 px-3 text-cyan-400">4.87%</td><td class="py-2.5 px-3 text-amber-400">7.14%</td><td class="py-2.5 px-3 text-indigo-300">226 bps</td></tr>
                     <tr><td class="py-2.5 px-3 font-bold">10Y Sovereign</td><td class="py-2.5 px-3 text-cyan-400">5.04%</td><td class="py-2.5 px-3 text-amber-400">7.27%</td><td class="py-2.5 px-3 text-indigo-300">222 bps</td></tr>
                 </tbody>
             </table>
@@ -271,7 +271,7 @@
 
     <script>
         const tenors = ['3M', '6M', '2Y', '5Y', '10Y'];
-        const usData = [4.46, 4.66, 4.85, 4.86, 5.04];
+        const usData = [4.5, 4.64, 4.85, 4.87, 5.04];
         const inData = [6.11, 6.64, 6.87, 7.14, 7.27];
         const spreadData = usData.map((u, i) => Math.round((inData[i] - u) * 100));
 
